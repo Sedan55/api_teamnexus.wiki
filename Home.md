@@ -1,8 +1,10 @@
 # Documentazione API piattaforma TEAM NEXUS
-## ⚠Utilizzare solo metodo POST⚠
+## ⚠ Utilizzare solo metodo POST ⚠
 
 * Username e password verranno fornite dall’amministratore
 * TOKEN_API vi verrà fornito dall’amministratore
+
+***
 
 ### GET PRODUCTS
 Scarica la lista dei prodotti COMPLETA
@@ -45,7 +47,7 @@ Response:
 ***
 
 ### BOOKING
-⚠La prenotazione ha durata massima di 30 minuti, dopodichè non si potrà inserire l'ordine⚠
+**⚠ La prenotazione ha durata massima di 30 minuti, dopodichè non si potrà inserire l'ordine ⚠**
 
 _Si consiglia di effettuare il controllo dell'esistenza del codice prima di effettuare la prenotazione._
 

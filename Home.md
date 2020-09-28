@@ -113,6 +113,17 @@ Controllare prima dell'inserimento dell'ordine i dati utente nella blacklist per
 
 `{'success': True}`
 
+***
+### INSERT SCREEN
+
+**AL MOMENTO NON FUNZIONANTE**
+
+`[asin]` = asin del prodotto
+`[ordine]` = numero dell'ordine
+`[url]` = url dello screenshoot
+
+
+**AL MOMENTO NON FUNZIONANTE**
 
 ***
 

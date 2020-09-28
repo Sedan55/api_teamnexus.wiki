@@ -33,6 +33,8 @@ Response:
 ### BOOKING
 ⚠La prenotazione ha durata massima di 30 minuti, dopodichè non si potrà inserire l'ordine⚠
 
+_Si consiglia di effettuare il controllo dell'esistenza del codice prima di effettuare la prenotazione._
+
 
 `[asin]` = asin del prodotto da prenotare (estraibile dal codice tramite API “GET ASIN”)
 
@@ -44,7 +46,16 @@ Ritorna:
 * -3: Codice del prodotto non trovato
 * -1: Errore del server
 * -2: Prodotto esaurito
-* data: Dizionario JSON contente stato della richiesta, id della prenotazione e link del prodotto
+* data: Dizionario contente stato della richiesta, id della prenotazione e link del prodotto
+
+
+**Response "Prodotto esaurito":**
+
+`{'success': False}`
+
+
+**Response "Prenotazione effettuata":**
+`{'success': True, 'id': 8087, 'link': 'https://*******.com/?id=*******'}`
 
 
 ***
@@ -58,13 +69,16 @@ Ritorna:
 * -1: Errore server
 * resp1: Dizionario JSON contente stato della richiesta
 
+Response:
+
+`1`
+
 ***
 
 ### INSERT ORDER
 Controllare prima dell'inserimento dell'ordine i dati utente nella blacklist per evitare errori.
 
 `[id]` = id della prenotazione
-
 
 `[cliente]` = nominativo del cliente
 

@@ -9,14 +9,24 @@ Controllare sempre prima di procedere con il booking se l'utente è in blacklist
 
 `[search]` = dato che si vuole verificare nella blacklist (email o profilo amazon)
 
-**Ritorna “0” se l’utente è in blacklist, altrimenti ritorna “1”**
+**Utente NON in blacklist**
+
+Response
+`1`
+
+**Utente in blacklist**
+
+Response
+`0`
 
 
 ***
 
 ### GET ASIN
 `[codice]` = codice di cui si vuole ottenere l’ASIN
-Ritorna l’ASIN del prodotto inserendo il codice
+
+Response:
+`B08531VXWF`
 
 ***
 

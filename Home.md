@@ -16,7 +16,7 @@ Response:
 
 `[{"asin":"B07Y58HB3J","nome":"hub multiporta tipo c 4k hdmi (B07Y58HB3J)","codice":"F1-AG000","nazione":"IT","pezzitot":"7","pezzigg":"2","pezzi":"1","tasse":"NO","note":"","commissione":"1","attivo":"no"}]`
 
-
+***
 
 ### Check Blacklist
 Controllare sempre prima di procedere con il booking se l'utente è in blacklist

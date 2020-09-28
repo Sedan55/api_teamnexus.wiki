@@ -55,6 +55,7 @@ Ritorna:
 
 
 **Response "Prenotazione effettuata":**
+
 `{'success': True, 'id': 8087, 'link': 'https://*******.com/?id=*******'}`
 
 
@@ -87,6 +88,17 @@ Controllare prima dell'inserimento dell'ordine i dati utente nella blacklist per
 `[profilo]` = link profilo Amazon
 
 `[paypal]` = mail PayPal
+
+
+Response "Errore":
+
+`{'success': False, 'error': 'Profilo non valido'}`
+
+
+Response "Successo":
+
+`{'success': True}`
+
 
 ***
 

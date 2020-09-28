@@ -110,6 +110,11 @@ Response "Successo":
 
 `[ordine]` = numero ordine di cui si vuole inserire la recensione
 
+Response "Successo":
+
+`{'success': True}`
+
+
 ***
 
 ### CHECK REFUND
@@ -119,4 +124,10 @@ Response "Successo":
 `[nazione]` = nazione dell’ordine
 
 `[ordine]` = numero ordine di cui si vuole controllare lo stato del rimborso nel formato xxx-xxxxxxx-xxxxxxx
+
+
+Response:
+
+`{'success': True, 'rimborso': None, 'imgrimborso': None}`
+
 

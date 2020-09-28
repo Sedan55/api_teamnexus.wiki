@@ -4,7 +4,7 @@
 * Username e password verranno fornite dall’amministratore
 * TOKEN_API vi verrà fornito dall’amministratore
 
-### getProducts
+### GET PRODUCTS
 Scarica la lista dei prodotti COMPLETA
 
 `[nazione]` = nazionalità dei prodotti
@@ -13,6 +13,7 @@ Scarica la lista dei prodotti COMPLETA
 
 
 Response:
+
 `[{"asin":"B07Y58HB3J","nome":"hub multiporta tipo c 4k hdmi (B07Y58HB3J)","codice":"F1-AG000","nazione":"IT","pezzitot":"7","pezzigg":"2","pezzi":"1","tasse":"NO","note":"","commissione":"1","attivo":"no"}]`
 
 

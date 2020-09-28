@@ -4,6 +4,19 @@
 * Username e password verranno fornite dall’amministratore
 * TOKEN_API vi verrà fornito dall’amministratore
 
+### getProducts
+Scarica la lista dei prodotti COMPLETA
+
+`[nazione]` = nazionalità dei prodotti
+
+`[filtro]` = Usare sempre "ALL"
+
+
+Response:
+`[{"asin":"B07Y58HB3J","nome":"hub multiporta tipo c 4k hdmi (B07Y58HB3J)","codice":"F1-AG000","nazione":"IT","pezzitot":"7","pezzigg":"2","pezzi":"1","tasse":"NO","note":"","commissione":"1","attivo":"no"}]`
+
+
+
 ### Check Blacklist
 Controllare sempre prima di procedere con il booking se l'utente è in blacklist
 
@@ -90,12 +103,12 @@ Controllare prima dell'inserimento dell'ordine i dati utente nella blacklist per
 `[paypal]` = mail PayPal
 
 
-Response "Errore":
+**Response "Errore":**
 
 `{'success': False, 'error': 'Profilo non valido'}`
 
 
-Response "Successo":
+**Response "Successo":**
 
 `{'success': True}`
 
@@ -110,7 +123,7 @@ Response "Successo":
 
 `[ordine]` = numero ordine di cui si vuole inserire la recensione
 
-Response "Successo":
+**Response "Successo":**
 
 `{'success': True}`
 

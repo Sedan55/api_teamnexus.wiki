@@ -133,9 +133,9 @@ Controllare prima dell'inserimento dell'ordine i dati utente nella blacklist per
 
 `[asin]` = asin del prodotto
 
-`[nazione]` = nazione dell’ordine
-
 `[ordine]` = numero ordine di cui si vuole inserire la recensione
+
+`[review]` = link della recensione
 
 **Response "Successo":**
 

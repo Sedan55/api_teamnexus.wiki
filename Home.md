@@ -1,10 +1,14 @@
 # Documentazione API piattaforma TEAM NEXUS
-## ⚠ Utilizzare solo metodo POST ⚠
+
+1. Scaricare ed installare con il comando: `python setup.py install`
+2. Rinominare `/docs/config_sample.yml` in `/docs/config.yml` e riempire i campi mancati
+
 
 * Username e password verranno fornite dall’amministratore
-* TOKEN_API vi verrà fornito dall’amministratore
+* TOKEN vi verrà fornito dall’amministratore
 
 ***
+## ⚠ Utilizzare solo metodo POST ⚠
 
 ### GET PRODUCTS
 Scarica la lista dei prodotti COMPLETA
